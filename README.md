@@ -43,7 +43,7 @@ jenkins-cicd-pipeline/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/jenkins-cicd-pipeline.git
+git clone https://github.com/Pavan-Kumar-Shetty5/jenkins-cicd-pipeline.git
 ```
 
 **2. Build the Docker image**
